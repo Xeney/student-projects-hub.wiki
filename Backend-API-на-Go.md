@@ -32,7 +32,6 @@ backend/
 │   └── project.go          # Структуры Project, CreateProjectRequest
 ├── handlers/               # Обработчики HTTP запросов
 │   └── project_handler.go  # CRUD операции для проектов
-└── README.md               # Документация backend
 ```
 
 #### 📊 **Модель данных**
